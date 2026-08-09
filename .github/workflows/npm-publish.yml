@@ -22,8 +22,18 @@ jobs:
           node-version: 20
           registry-url: https://registry.npmjs.org
 
+      - name: Check Node and npm
+        run: |
+          node -v
+          npm -v
+
       - name: Install dependencies
-        run: npm install
+        run: npm install --no-audit --no-fund
+
+      - name: Check package version
+        run: |
+          npm pkg get name
+          npm pkg get version
 
       - name: Publish to npm
         run: npm publish --access public
