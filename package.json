@@ -5,8 +5,6 @@
   "keywords": [
     "levvleys",
     "baileys",
-    "levvicode/levvleys",
-    "levvleys/baileys",
     "whatsapp",
     "whatsapp-api",
     "whatsapp-web",
@@ -14,17 +12,21 @@
     "automation",
     "multi-device"
   ],
-  "homepage": "https://www.npmjs.com/package/levvleys",
+  "homepage": "https://github.com/LevviCodeID/levvleys",
   "repository": {
-    "url": "https://www.npmjs.com/package/levvleys"
+    "type": "git",
+    "url": "git+https://github.com/LevviCodeID/levvleys.git"
+  },
+  "bugs": {
+    "url": "https://github.com/LevviCodeID/levvleys/issues"
   },
   "license": "MIT",
-  "author": "levvleys",
+  "author": "LevviCode",
   "main": "lib/index.js",
   "types": "lib/index.d.ts",
   "files": [
-    "lib/*",
-    "WAProto/*",
+    "lib/",
+    "WAProto/",
     "engine-requirements.js"
   ],
   "scripts": {
@@ -50,20 +52,20 @@
     "@hapi/boom": "^9.1.3",
     "async-mutex": "^0.5.0",
     "axios": "^1.6.0",
-    "chalk": "^4.1.2",
-    "gradient-string": "^2.0.2",
     "cache-manager": "^5.7.6",
+    "chalk": "^4.1.2",
     "cheerio": "^1.0.0-rc.10",
+    "gradient-string": "^2.0.2",
     "libphonenumber-js": "^1.10.20",
     "libsignal": "npm:@levvicode/libsignal-node",
     "lodash": "^4.17.21",
+    "lru-cache": "^11.1.0",
     "music-metadata": "^7.12.3",
+    "p-queue": "^9.0.0",
     "pino": "^9.6",
     "protobufjs": "^6.11.3",
     "uuid": "^10.0.0",
-    "ws": "^8.13.0",
-    "lru-cache": "^11.1.0",
-    "p-queue": "^9.0.0"
+    "ws": "^8.13.0"
   },
   "devDependencies": {
     "@adiwajshing/eslint-config": "npm:@levvicode/eslint-config",
@@ -111,7 +113,6 @@
       "optional": true
     }
   },
-  "packageManager": "yarn@1.22.19",
   "engines": {
     "node": ">=20.0.0"
   }
