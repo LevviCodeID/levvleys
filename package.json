@@ -57,7 +57,7 @@
     "cheerio": "^1.0.0-rc.10",
     "gradient-string": "^2.0.2",
     "libphonenumber-js": "^1.10.20",
-    "libsignal": "npm:@levvsync/libsignal-node",
+    "libsignal": "npm:@levvsync/libsignal",
     "lodash": "^4.17.21",
     "lru-cache": "^11.1.0",
     "music-metadata": "^7.12.3",
